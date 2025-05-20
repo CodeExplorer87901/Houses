@@ -1,0 +1,195 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #333;
+}
+
+.containerr {
+    display: flex;
+    gap: 50px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+
+.div-4{
+   margin-top: 180px;
+}
+.h2{
+    font-size: 40px;
+}
+.p2{
+    font-size: 32px;
+    line-height: 1.5;
+}
+
+.back-link {
+  color: #c79337;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 10px;
+  
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.contact-grid {
+ 
+
+  margin-top: 20px;
+}
+
+.card{
+    margin-top: 30px;
+}
+
+.card, .form-card, .map-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #c79337;
+  text-decoration: none;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-card input {
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.form-card button {
+  background: #c79337;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.small-text {
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
+}
+
+.map-card iframe {
+  border-radius: 8px;
+}
+.map-card{
+    margin-top: 50px;
+    height: 600px;
+}
+
+
+
+
+/* Планшеты (макс. ширина 1024px) */
+@media (max-width: 1024px) {
+  .containerr {
+    flex-direction: column;
+    gap: 30px;
+    padding: 15px;
+  }
+
+  .div-4 {
+    margin-top: 100px;
+  }
+
+  .h2 {
+    font-size: 32px;
+  }
+
+  .p2 {
+    font-size: 24px;
+  }
+
+  .map-card {
+    height: 400px;
+  }
+}
+
+/* Смартфоны (макс. ширина 768px) */
+@media (max-width: 768px) {
+  .containerr {
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .div-4 {
+    margin-top: 60px;
+  }
+
+  .h2 {
+    font-size: 28px;
+  }
+
+  .p2 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .form-card input,
+  .form-card button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .map-card {
+    height: 300px;
+  }
+}
+
+/* Маленькие устройства (макс. ширина 480px) */
+@media (max-width: 480px) {
+  .h2 {
+    font-size: 24px;
+  }
+
+  .p2 {
+    font-size: 18px;
+  }
+
+  .form-card input,
+  .form-card button {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .card, .form-card, .map-card {
+    padding: 15px;
+  }
+
+  .map-card {
+    height: 250px;
+  }
+
+  .small-text {
+    font-size: 11px;
+  }
+}

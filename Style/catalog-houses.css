@@ -1,0 +1,189 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+}
+.containerrr {
+  display: flex;
+}
+.sidebar {
+  width: 250px;
+  background: white;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+}
+
+
+.menu {
+  list-style: none;
+  padding-left: 0;
+}
+
+.menu li {
+  position: relative;
+  padding-left: 20px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.menu-title::before {
+  content: "▶";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+/* Rotate arrow if open */
+.menu-title.open::before {
+  transform: rotate(90deg);
+}
+
+/* Submenu */
+.submenu {
+  display: none;
+  padding-left: 15px;
+  margin-top: 5px;
+}
+
+.submenu.show {
+  display: block;
+}
+
+
+.menu-title {
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+.menu ul {
+  list-style: none;
+  padding-left: 20px;
+  display: none;
+}
+.menu li ul li {
+  cursor: pointer;
+  margin: 5px 0;
+}
+.divv{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+button{
+    padding: 10px 10px;
+    border-radius: 5px;
+    background-color: #F39C32;
+    border: none;
+}
+h3{
+    font-size: 22px;
+}
+.content {
+  flex: 1;
+  padding: 20px;
+}
+.cards {
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.price {
+  font-weight: bold;
+  margin-top: 10px;
+}
+.aaa{
+  text-decoration: none;
+  color: #000;
+}
+
+
+/* Планшеты (макс. ширина 1024px) */
+@media (max-width: 1024px) {
+  .containerrr {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 300px;
+  }
+}
+
+/* Смартфоны (макс. ширина 768px) */
+@media (max-width: 768px) {
+  .divv {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Маленькие экраны (макс. ширина 480px) */
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 10px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .menu-title {
+    font-size: 16px;
+  }
+
+  .menu li ul li {
+    font-size: 14px;
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  button {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
